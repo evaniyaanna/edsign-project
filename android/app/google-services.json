@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "739183634022",
+    "project_id": "edsign-c79f6",
+    "storage_bucket": "edsign-c79f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739183634022:android:2b663e990e81af1ed8efa7",
+        "android_client_info": {
+          "package_name": "com.example.edsign"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCufuxZHfuH9geLoOpLmcoQHOXsLtQzxiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739183634022:android:fc15ca36c553d3bed8efa7",
+        "android_client_info": {
+          "package_name": "com.shreya.sanket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCufuxZHfuH9geLoOpLmcoQHOXsLtQzxiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
